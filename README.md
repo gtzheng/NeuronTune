@@ -70,3 +70,14 @@ python main.py --dataset waterbirds\
                 --class_balanced True\
                 --algorithm neuron-tune
 ```
+
+## Citation 
+Please consider citing this paper if you find the code helpful.
+```
+@inproceedings{zheng2025neurontune,
+ title={NeuronTune: Towards Self-Guided Spurious Bias Mitigation},
+ author={Zheng, Guangtao and Ye, Wenqian and Zhang, Aidong},
+ booktitle={Proceedings of the 42nd International Conference on Machine Learning (ICML)},
+ year={2025}
+}
+```
